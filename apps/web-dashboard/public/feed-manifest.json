@@ -1,33 +1,29 @@
 {
-  "updatedAt": "2026-11-23T17:45:10.438Z",
+  "updatedAt": "2026-11-30T18:48:08.304Z",
   "codeforces": {
-    "fetchedAt": "2026-11-23T17:44:07.621Z",
-    "count": 11541,
-    "newSinceLastFetch": 15,
+    "fetchedAt": "2026-11-30T18:47:07.006Z",
+    "count": 11549,
+    "newSinceLastFetch": 8,
     "sampleNew": [
-      "codeforces-2289F-problem-from-malinovka",
-      "codeforces-2289B-problem-from-chebarkul",
-      "codeforces-2289D-problem-from-yuzhnouralsk",
-      "codeforces-2289C-problem-from-ust-katav",
-      "codeforces-2289A-problem-from-dolgoderevenskoye",
-      "codeforces-2288C-reimu-hakurei-and-the-youkai",
-      "codeforces-2288A-youmu-konpaku-and-the-duel",
-      "codeforces-2287D-patchouli-knowledge-and-the-string"
+      "codeforces-2292A-picnic-for-two",
+      "codeforces-2292G-soft-memories",
+      "codeforces-2292E-blush",
+      "codeforces-2292C-finding-shapes-in-the-clouds",
+      "codeforces-2292B-grapefruit-juice",
+      "codeforces-2292F-pink-black",
+      "codeforces-2292H-missed-call",
+      "codeforces-2292D-unexpected-precipitation"
     ]
   },
   "leetcode": {
-    "fetchedAt": "2026-11-23T17:45:10.438Z",
-    "count": 3332,
-    "newSinceLastFetch": 8,
+    "fetchedAt": "2026-11-30T18:48:08.304Z",
+    "count": 3336,
+    "newSinceLastFetch": 4,
     "sampleNew": [
-      "leetcode-assign-umbrella-on-rainy-days",
-      "leetcode-count-dominant-elements",
-      "leetcode-minimum-range-after-sum-operations",
-      "leetcode-minimum-operations-to-make-mountain-array-i",
-      "leetcode-minimum-cost-to-make-all-array-elements-equal",
-      "leetcode-earliest-signal-activation-times",
-      "leetcode-minimum-set-bits-in-a-valid-integer",
-      "leetcode-minimum-cost-to-delete-array"
+      "leetcode-find-the-mirror-exception",
+      "leetcode-count-valid-k-distance-strings",
+      "leetcode-maximum-billboard-revenue",
+      "leetcode-weighted-range-sum-queries"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-11-23T17:44:07.554Z",
+  "fetchedAt": "2026-11-30T18:47:06.947Z",
   "platform": "codeforces",
-  "count": 11541,
+  "count": 11549,
   "problems": [
     {
       "id": "codeforces-2276A-perfect-sandwiches",
@@ -27110,6 +27110,31 @@
       "source": "codeforces-api"
     },
     {
+      "id": "codeforces-2292A-picnic-for-two",
+      "platform": "codeforces",
+      "platformId": "2292A",
+      "title": "Picnic for Two",
+      "url": "https://codeforces.com/problemset/problem/2292/A",
+      "difficulty": "900",
+      "rating": 900,
+      "topics": [
+        "implementation",
+        "math"
+      ],
+      "patterns": [
+        "implementation",
+        "math"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
       "id": "codeforces-2290D-letters-down",
       "platform": "codeforces",
       "platformId": "2290D",
@@ -47037,6 +47062,105 @@
       "source": "codeforces-api"
     },
     {
+      "id": "codeforces-2292G-soft-memories",
+      "platform": "codeforces",
+      "platformId": "2292G",
+      "title": "Soft Memories",
+      "url": "https://codeforces.com/problemset/problem/2292/G",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "greedy",
+        "sortings"
+      ],
+      "patterns": [
+        "greedy"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2292E-blush",
+      "platform": "codeforces",
+      "platformId": "2292E",
+      "title": "Blush",
+      "url": "https://codeforces.com/problemset/problem/2292/E",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "binary-search",
+        "bitmasks",
+        "greedy",
+        "math"
+      ],
+      "patterns": [
+        "binary search"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2292C-finding-shapes-in-the-clouds",
+      "platform": "codeforces",
+      "platformId": "2292C",
+      "title": "Finding Shapes in the Clouds",
+      "url": "https://codeforces.com/problemset/problem/2292/C",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "constructive-algorithms",
+        "strings"
+      ],
+      "patterns": [
+        "constructive algorithms",
+        "strings"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2292B-grapefruit-juice",
+      "platform": "codeforces",
+      "platformId": "2292B",
+      "title": "Grapefruit Juice",
+      "url": "https://codeforces.com/problemset/problem/2292/B",
+      "difficulty": "1100",
+      "rating": 1100,
+      "topics": [
+        "greedy",
+        "sortings"
+      ],
+      "patterns": [
+        "greedy"
+      ],
+      "companies": [],
+      "level": "newbie",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
       "id": "codeforces-2290H-extra-road",
       "platform": "codeforces",
       "platformId": "2290H",
@@ -47148,7 +47272,6 @@
       "topics": [
         "data-structures",
         "greedy",
-        "meet-in-the-middle",
         "sortings",
         "two-pointers"
       ],
@@ -47174,8 +47297,7 @@
       "rating": 1100,
       "topics": [
         "binary-search",
-        "data-structures",
-        "divide-and-conquer"
+        "data-structures"
       ],
       "patterns": [
         "binary search"
@@ -47198,10 +47320,12 @@
       "difficulty": "1100",
       "rating": 1100,
       "topics": [
-        "math"
+        "math",
+        "number-theory"
       ],
       "patterns": [
-        "math"
+        "math",
+        "number theory"
       ],
       "companies": [],
       "level": "newbie",
@@ -87001,6 +87125,32 @@
       "source": "codeforces-api"
     },
     {
+      "id": "codeforces-2292F-pink-black",
+      "platform": "codeforces",
+      "platformId": "2292F",
+      "title": "Pink-Black",
+      "url": "https://codeforces.com/problemset/problem/2292/F",
+      "difficulty": "1400",
+      "rating": 1400,
+      "topics": [
+        "constructive-algorithms",
+        "dfs-and-similar",
+        "dsu",
+        "graphs"
+      ],
+      "patterns": [
+        "graphs"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
       "id": "codeforces-2285F-mooclear-reactor-3",
       "platform": "codeforces",
       "platformId": "2285F",
@@ -99424,6 +99574,55 @@
       ],
       "patterns": [
         "graphs"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2292H-missed-call",
+      "platform": "codeforces",
+      "platformId": "2292H",
+      "title": "Missed Call",
+      "url": "https://codeforces.com/problemset/problem/2292/H",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "dp",
+        "graphs",
+        "trees"
+      ],
+      "patterns": [
+        "dynamic programming"
+      ],
+      "companies": [],
+      "level": "specialist",
+      "status": "unseen",
+      "attempts": 0,
+      "confidence": 0,
+      "notes": "",
+      "mistakes": [],
+      "source": "codeforces-api"
+    },
+    {
+      "id": "codeforces-2292D-unexpected-precipitation",
+      "platform": "codeforces",
+      "platformId": "2292D",
+      "title": "Unexpected Precipitation",
+      "url": "https://codeforces.com/problemset/problem/2292/D",
+      "difficulty": "1500",
+      "rating": 1500,
+      "topics": [
+        "dp",
+        "games"
+      ],
+      "patterns": [
+        "dynamic programming"
       ],
       "companies": [],
       "level": "specialist",
