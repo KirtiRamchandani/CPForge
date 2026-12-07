@@ -1,29 +1,33 @@
 {
-  "updatedAt": "2026-11-30T18:48:08.304Z",
+  "updatedAt": "2026-12-07T18:52:29.081Z",
   "codeforces": {
-    "fetchedAt": "2026-11-30T18:47:07.006Z",
-    "count": 11549,
-    "newSinceLastFetch": 8,
+    "fetchedAt": "2026-12-07T18:51:28.427Z",
+    "count": 11555,
+    "newSinceLastFetch": 10643,
     "sampleNew": [
-      "codeforces-2292A-picnic-for-two",
-      "codeforces-2292G-soft-memories",
-      "codeforces-2292E-blush",
-      "codeforces-2292C-finding-shapes-in-the-clouds",
-      "codeforces-2292B-grapefruit-juice",
-      "codeforces-2292F-pink-black",
-      "codeforces-2292H-missed-call",
-      "codeforces-2292D-unexpected-precipitation"
+      "codeforces-2285A-",
+      "codeforces-2284A2-15k4jr3b",
+      "codeforces-2284A1-15k4jr3b",
+      "codeforces-2283B-",
+      "codeforces-2283A-",
+      "codeforces-2278B-",
+      "codeforces-2278A-six",
+      "codeforces-2277A-"
     ]
   },
   "leetcode": {
-    "fetchedAt": "2026-11-30T18:48:08.304Z",
-    "count": 3336,
-    "newSinceLastFetch": 4,
+    "fetchedAt": "2026-12-07T18:52:29.081Z",
+    "count": 3344,
+    "newSinceLastFetch": 8,
     "sampleNew": [
-      "leetcode-find-the-mirror-exception",
-      "leetcode-count-valid-k-distance-strings",
-      "leetcode-maximum-billboard-revenue",
-      "leetcode-weighted-range-sum-queries"
+      "leetcode-k-step-array-simulation",
+      "leetcode-time-needed-to-receive-candy",
+      "leetcode-decrypt-the-message",
+      "leetcode-valid-prefix-sum-rearrangement",
+      "leetcode-minimum-steps-to-target-cell",
+      "leetcode-minimum-operations-to-make-array-palindromic",
+      "leetcode-longest-mirror-subsequence",
+      "leetcode-sort-array-using-prefix-reversals-ii"
     ]
   }
 }
