@@ -1,33 +1,29 @@
 {
-  "updatedAt": "2026-12-07T18:52:29.081Z",
+  "updatedAt": "2026-12-15T01:04:06.073Z",
   "codeforces": {
-    "fetchedAt": "2026-12-07T18:51:28.427Z",
-    "count": 11555,
-    "newSinceLastFetch": 10643,
+    "fetchedAt": "2026-12-15T01:03:00.911Z",
+    "count": 11591,
+    "newSinceLastFetch": 10679,
     "sampleNew": [
-      "codeforces-2285A-",
-      "codeforces-2284A2-15k4jr3b",
-      "codeforces-2284A1-15k4jr3b",
-      "codeforces-2283B-",
-      "codeforces-2283A-",
-      "codeforces-2278B-",
-      "codeforces-2278A-six",
-      "codeforces-2277A-"
+      "codeforces-2285A-composite-permutation",
+      "codeforces-2284A2-15k4jr3b-hard-version",
+      "codeforces-2284A1-15k4jr3b-easy-version",
+      "codeforces-2283B-rhythmic-string",
+      "codeforces-2283A-numbers-on-the-board",
+      "codeforces-2278B-stakes-and-shapes",
+      "codeforces-2278A-fraction-and-six",
+      "codeforces-2277A-subset-selecting"
     ]
   },
   "leetcode": {
-    "fetchedAt": "2026-12-07T18:52:29.081Z",
-    "count": 3344,
-    "newSinceLastFetch": 8,
+    "fetchedAt": "2026-12-15T01:04:06.073Z",
+    "count": 3348,
+    "newSinceLastFetch": 4,
     "sampleNew": [
-      "leetcode-k-step-array-simulation",
-      "leetcode-time-needed-to-receive-candy",
-      "leetcode-decrypt-the-message",
-      "leetcode-valid-prefix-sum-rearrangement",
-      "leetcode-minimum-steps-to-target-cell",
-      "leetcode-minimum-operations-to-make-array-palindromic",
-      "leetcode-longest-mirror-subsequence",
-      "leetcode-sort-array-using-prefix-reversals-ii"
+      "leetcode-longest-subsequence-with-prime-differences-i",
+      "leetcode-count-pairs-with-equal-digit-sum-and-index-gap",
+      "leetcode-longest-subsequence-with-prime-differences-ii",
+      "leetcode-smallest-balanced-split-queries"
     ]
   }
 }
