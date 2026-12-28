@@ -1,33 +1,29 @@
 {
-  "updatedAt": "2026-12-21T14:41:21.709Z",
+  "updatedAt": "2026-12-28T15:58:02.013Z",
   "codeforces": {
-    "fetchedAt": "2026-12-21T14:40:18.444Z",
-    "count": 11612,
-    "newSinceLastFetch": 21,
+    "fetchedAt": "2026-12-28T15:56:55.868Z",
+    "count": 11643,
+    "newSinceLastFetch": 31,
     "sampleNew": [
-      "codeforces-2297E-array-generator",
-      "codeforces-2299N-convex-frogs",
-      "codeforces-2299M-cable-car-survey",
-      "codeforces-2299L-packing-hats",
-      "codeforces-2299J-ranking-llms",
-      "codeforces-2299I-the-hole-story",
-      "codeforces-2299H-harry-doing-pottery",
-      "codeforces-2299F-connect-the-dots"
+      "codeforces-2305C-who-clapped",
+      "codeforces-2305B-stable-wall",
+      "codeforces-2305A-quiet-hour-alarm",
+      "codeforces-2304A-tired-knights",
+      "codeforces-2300C-between-neighbors",
+      "codeforces-2300A-blue-candies-only",
+      "codeforces-2305E-no-trace",
+      "codeforces-2305D-separate-lily-pads"
     ]
   },
   "leetcode": {
-    "fetchedAt": "2026-12-21T14:41:21.709Z",
-    "count": 3356,
-    "newSinceLastFetch": 8,
+    "fetchedAt": "2026-12-28T15:58:02.013Z",
+    "count": 3360,
+    "newSinceLastFetch": 4,
     "sampleNew": [
-      "leetcode-sum-of-subarray-extremum-ratios-i",
-      "leetcode-total-character-score",
-      "leetcode-count-subarrays-with-exactly-two-equal-endpoints",
-      "leetcode-maximum-score-with-switching-and-decay-penalties-i",
-      "leetcode-sum-of-subarray-extremum-ratios-iii",
-      "leetcode-count-good-arrays",
-      "leetcode-sum-of-subarray-extremum-ratios-ii",
-      "leetcode-sum-of-subarray-extremum-ratios-iv"
+      "leetcode-maximum-reachable-level",
+      "leetcode-permutation-difference-between-two-strings-ii",
+      "leetcode-number-of-subarrays-with-bitwise-and-equal-to-gcd-i",
+      "leetcode-number-of-subarrays-with-bitwise-and-equal-to-gcd-ii"
     ]
   }
 }
