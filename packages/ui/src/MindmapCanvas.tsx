@@ -140,4 +140,13 @@ const layoutTree = (root: RoadmapNode) => {
   return { nodes, edges };
 };
 
-const truncate = (value: string, max: number) => (value.length > max ? `${value.slice(0, max - 1)}…` : value);
+const truncate = (value: string, max: number) => {
+  if (value.length <= max) return value;
+  const end = max - 1;
+  const splitsPair =
+    value.charCodeAt(end - 1) >= 0xd800 &&
+    value.charCodeAt(end - 1) <= 0xdbff &&
+    value.charCodeAt(end) >= 0xdc00 &&
+    value.charCodeAt(end) <= 0xdfff;
+  return `${value.slice(0, splitsPair ? end - 1 : end)}…`;
+};
